@@ -34,7 +34,7 @@ const App = () => {
 
         {/* Default redirect */}
         <Route path="/" element={<Navigate to={isAuthenticated ? '/dashboard' : '/login'} replace />} />
-        
+
         {/* 404 */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

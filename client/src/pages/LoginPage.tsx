@@ -69,7 +69,7 @@ export default function LoginPage() {
       setPhoneNumber(data.phone);
       setShowOTP(true);
       setCountdown(60);
-      
+
       const timer = setInterval(() => {
         setCountdown((prev) => {
           if (prev <= 1) {
@@ -121,13 +121,13 @@ export default function LoginPage() {
   // Resend OTP
   const handleResendOTP = async () => {
     if (countdown > 0) return;
-    
+
     setIsLoading(true);
     try {
       const response = await sendOTP(phoneNumber);
       setOtpId(response.data.otpId);
       setCountdown(60);
-      
+
       const timer = setInterval(() => {
         setCountdown((prev) => {
           if (prev <= 1) {

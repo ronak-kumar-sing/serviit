@@ -7,7 +7,7 @@ interface AuthState {
   accessToken: string | null;
   isAuthenticated: boolean;
   isLoading: boolean;
-  
+
   // Actions
   setUser: (user: User) => void;
   setAccessToken: (token: string) => void;
@@ -25,7 +25,7 @@ export const useAuthStore = create<AuthState>()(
       isLoading: false,
 
       setUser: (user) => set({ user, isAuthenticated: true }),
-      
+
       setAccessToken: (token) => {
         localStorage.setItem('accessToken', token);
         set({ accessToken: token });

@@ -314,22 +314,20 @@ export default function SignupPage() {
                     <div className="grid grid-cols-2 gap-4">
                       <div
                         onClick={() => phoneRegForm.setValue('role', 'customer')}
-                        className={`flex flex-col items-center gap-2 p-4 border-2 rounded-lg cursor-pointer transition-all ${
-                          phoneRegForm.watch('role') === 'customer'
+                        className={`flex flex-col items-center gap-2 p-4 border-2 rounded-lg cursor-pointer transition-all ${phoneRegForm.watch('role') === 'customer'
                             ? 'border-primary bg-primary/5'
                             : 'border-slate-200 hover:border-slate-300'
-                        }`}
+                          }`}
                       >
                         <User className="h-6 w-6" />
                         <span className="font-medium text-sm">Hire Services</span>
                       </div>
                       <div
                         onClick={() => phoneRegForm.setValue('role', 'provider')}
-                        className={`flex flex-col items-center gap-2 p-4 border-2 rounded-lg cursor-pointer transition-all ${
-                          phoneRegForm.watch('role') === 'provider'
+                        className={`flex flex-col items-center gap-2 p-4 border-2 rounded-lg cursor-pointer transition-all ${phoneRegForm.watch('role') === 'provider'
                             ? 'border-primary bg-primary/5'
                             : 'border-slate-200 hover:border-slate-300'
-                        }`}
+                          }`}
                       >
                         <Briefcase className="h-6 w-6" />
                         <span className="font-medium text-sm">Offer Services</span>
@@ -406,22 +404,20 @@ export default function SignupPage() {
                     <div className="grid grid-cols-2 gap-4">
                       <div
                         onClick={() => emailRegForm.setValue('role', 'customer')}
-                        className={`flex flex-col items-center gap-2 p-4 border-2 rounded-lg cursor-pointer transition-all ${
-                          emailRegForm.watch('role') === 'customer'
+                        className={`flex flex-col items-center gap-2 p-4 border-2 rounded-lg cursor-pointer transition-all ${emailRegForm.watch('role') === 'customer'
                             ? 'border-primary bg-primary/5'
                             : 'border-slate-200 hover:border-slate-300'
-                        }`}
+                          }`}
                       >
                         <User className="h-6 w-6" />
                         <span className="font-medium text-sm">Hire Services</span>
                       </div>
                       <div
                         onClick={() => emailRegForm.setValue('role', 'provider')}
-                        className={`flex flex-col items-center gap-2 p-4 border-2 rounded-lg cursor-pointer transition-all ${
-                          emailRegForm.watch('role') === 'provider'
+                        className={`flex flex-col items-center gap-2 p-4 border-2 rounded-lg cursor-pointer transition-all ${emailRegForm.watch('role') === 'provider'
                             ? 'border-primary bg-primary/5'
                             : 'border-slate-200 hover:border-slate-300'
-                        }`}
+                          }`}
                       >
                         <Briefcase className="h-6 w-6" />
                         <span className="font-medium text-sm">Offer Services</span>
